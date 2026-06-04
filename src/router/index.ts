@@ -47,6 +47,10 @@ const router = createRouter({
         role: 'admin',
       },
     },
+    {
+      path: '/products',
+      component: () => import('@/pages/ProductPage.vue'),
+    },
   ],
 })
 
